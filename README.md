@@ -1,5 +1,7 @@
 <div align="center">
+
 # Pose Estimation and Autonomous Mapping of unknown environment using multi-sensor fusion with Extended Kalman Filter
+
 </div>
 
 Tested on:
