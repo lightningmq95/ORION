@@ -105,7 +105,7 @@ ros2 run simple_robot_control robot_subscriber
 
 Run ros2 topic list to see the available topics from the simulation which you can use to access camera, odometry, lidar data, etc.
 
-### If Gazebo shows errors and crashes, install it using
+### If Gazebo throws any errors and crashes use the below commands 
 
 ```sh
 sudo pkill -f gazebo
