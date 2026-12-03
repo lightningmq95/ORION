@@ -4,6 +4,8 @@
 
 </div>
 
+See [GitHub Releases](https://github.com/lightningmq95/ORION/releases) for versioned source downloads and release notes.
+
 Tested on:
 
 - Ubuntu 24.04 (ROS2 Jazzy) and Ubuntu 26.04 (ROS2 Lyrical).
