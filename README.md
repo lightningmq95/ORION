@@ -1,4 +1,6 @@
-## Pose Estimation and Autonomous Mapping of unknown environment using multi-sensor fusion with Extended Kalman Filter
+<div align="center">
+# Pose Estimation and Autonomous Mapping of unknown environment using multi-sensor fusion with Extended Kalman Filter
+</div>
 
 Tested on:
 
@@ -111,3 +113,9 @@ Run ros2 topic list to see the available topics from the simulation which you ca
 sudo pkill -f gazebo
 sudo pkill -f ign
 ```
+
+### License
+
+ORION's original code is licensed under the [Apache License 2.0](LICENSE).
+See [Third-party notices](THIRD_PARTY_NOTICES.md) for the bundled Gazebo assets,
+ROS test templates, and the `pointcloud_to_laserscan` runtime dependency.
